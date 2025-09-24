@@ -1,0 +1,196 @@
+/*
+    Estilos gerais da página
+*/
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #161b22;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #21262d;
+}
+
+h1, h2, h3 {
+    color: #58a6ff;
+    font-weight: 600;
+    border-bottom: 2px solid #21262d;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+/*
+    Estilos para os elementos de mídia (vídeo e áudio)
+*/
+video, audio, embed {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    margin-top: 15px;
+}
+
+video {
+    background-color: #000;
+}
+
+/*
+    Estilos para seções e containers
+*/
+section {
+    background-color: #161b22;
+    padding: 20px;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+figure {
+    margin: 0;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+     font-size: 40;
+    font-style: italic;
+    color: #8b949e;
+    margin-top: 10px;
+}
+
+/*
+    Estilos para o painel de detalhes e botões
+*/
+details {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+summary {
+    font-weight: bold;
+    color: #58a6ff;
+    cursor: pointer;
+}
+
+button {
+    background-color: #238636;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #2ea043;
+}
+
+dialog {
+    background-color: #161b22;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.7);
+}
+
+/*
+    Estilos para barras de progresso e medidores
+*/
+progress, meter {
+    width: 100%;
+    height: 25px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+progress::-webkit-progress-bar, meter::-webkit-meter-bar {
+    background-color: #21262d;
+}
+
+progress::-webkit-progress-value, meter::-webkit-meter-optimum-value {
+    background-color: #2ea043;
+}
+
+mark {
+    background-color: #49630c;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+aside {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+aside li::before {
+    content: "🎮"; /* Ícone de controle de jogo */
+    position: absolute;
+    left: 0;
+    color: #58a6ff;
+}
+
+.video-container {
+  /* Define a proporção de 16:9 para o vídeo */
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+  /* Faz o iframe ocupar todo o espaço do container */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* --- */
+
+/* Usando a Media Query para ajustar a largura em telas menores */
+@media (max-width: 900px) {
+  .video-container {
+    /* Em telas de até 900px, o container pode ter uma largura máxima menor, se desejar */
+    max-width: 600px;
+    margin: 0 auto; /* Centraliza o container */
+  }
+}
